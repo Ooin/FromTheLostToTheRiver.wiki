@@ -1,1 +1,1 @@
-> com.river.entity.dao
+> com.river.dao.entity
